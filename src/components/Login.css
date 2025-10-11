@@ -210,8 +210,10 @@ button:disabled {
   justify-content: flex-start;
   align-items: center;
 }
-thenaddthese new styles for the org bar and titles: css Copy code
-  /* Top Organization Bar */ .org-bar {
+
+/* thenaddthese new styles for the org bar and titles: css Copy code */
+/* Top Organization Bar */
+.org-bar {
   width: 100%;
   text-align: center;
   padding: 20px 0;
