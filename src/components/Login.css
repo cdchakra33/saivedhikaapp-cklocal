@@ -1,0 +1,240 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to right, #f0f4ff, #fafbff);
+}
+
+/* Page Layout */
+.login-page {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px;
+  caret-color: transparent;
+}
+
+/* LEFT SECTION */
+.login-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-right: 40px;
+  pointer-events: none;
+}
+
+/* Background for Stats Section */
+.stats-background {
+  background: linear-gradient(135deg, #e3f2fd 0%, #fff 100%);
+  border: 2px solid #d6e4ff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.sai-image {
+  width: 250px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  display: block;
+}
+
+/* RIGHT SECTION */
+.login-card {
+  flex: 1;
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  caret-color: transparent;
+  user-select: none;
+}
+
+/* ORGANIZATION HEADER */
+.org-header {
+  margin-bottom: 20px;
+}
+
+.org-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e3c72;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.org-subtitle {
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: 5px;
+}
+
+/* LOGO */
+.logo-section {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0 15px 0;
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* FORM TITLE */
+.login-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+  user-select: none;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  caret-color: auto;
+  cursor: text;
+}
+
+input:focus {
+  border-color: #3b5998;
+  box-shadow: 0 0 5px rgba(59, 89, 152, 0.4);
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #3b5998, #2b387a);
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 6px;
+  margin-top: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #2b387a, #3b5998);
+}
+
+button:disabled {
+  background: #888;
+  cursor: not-allowed;
+}
+
+/* LINKS */
+.options {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.options a {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.options a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .login-page {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .login-left {
+    margin-right: 0;
+    margin-bottom: 30px;
+  }
+
+  .sai-image {
+    width: 180px;
+  }
+
+  .org-title {
+    font-size: 18px;
+  }
+
+  .org-subtitle {
+    font-size: 14px;
+  }
+}
+
+/* Disable unwanted caret outside input */
+.login-page *:focus {
+  outline: none !important;
+}
+
+/* Google Font Imports */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap");
+
+/* Wrapper */
+.login-wrapper {
+  background: linear-gradient(to bottom right, #fffaf3, #fff8f0);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+thenaddthese new styles for the org bar and titles: css Copy code
+  /* Top Organization Bar */ .org-bar {
+  width: 100%;
+  text-align: center;
+  padding: 20px 0;
+  background: linear-gradient(90deg, #ffd700, #ff6b00, #dd2476);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.org-name {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: 1px;
+}
+
+.org-subtitle {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #fff8dc, #ffe4b5, #ffb347);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
