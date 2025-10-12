@@ -4,6 +4,7 @@ import { loginAdmin } from "../api/auth";
 import StatsSlider from "./StatsSlider";
 import logo from "../assets/logo.png";
 import { Link } from "react-router-dom";
+import Sai3 from "../assets/Sai3.png";
 
 function Login() {
   const [loggingIn, setLoggingIn] = useState(false);
@@ -35,7 +36,7 @@ function Login() {
       {/* Organization Header Bar */}
       <div className="org-bar">
         <h1 className="org-name">Sri Sathya Sai Seva Organization (India)</h1>
-        <h3 className="org-subtitle">Sai Vedhika (Event Management)</h3>
+        <p className="org-subtitle">Sai Vedhika (Event Management)</p>
       </div>
 
       {/* Page Body */}
@@ -44,7 +45,7 @@ function Login() {
           <div className="stats-background">
             <div className="sai-image-container">
               <img
-                src="/assets/sathya-sai-baba.png"
+                src={Sai3}
                 alt="Sathya Sai Baba"
                 className="sai-image"
                 draggable="false"

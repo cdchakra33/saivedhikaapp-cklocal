@@ -32,19 +32,15 @@ body {
   pointer-events: none;
 }
 
-/* Background for Stats Section */
-.stats-background {
-  background: linear-gradient(135deg, #e3f2fd 0%, #fff 100%);
-  border: 2px solid #d6e4ff;
-  border-radius: 15px;
-  padding: 30px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-}
-
 .sai-image {
-  width: 250px;
+  width: 100%;
+  height: 75%;
+  object-fit: cover; /* makes it fill nicely */
   border-radius: 15px;
-  margin-bottom: 20px;
+  pointer-events: none;
+  user-select: none;
+  cursor: default;
+  outline: none;
   display: block;
 }
 
@@ -210,21 +206,61 @@ button:disabled {
   justify-content: flex-start;
   align-items: center;
 }
-thenaddthese new styles for the org bar and titles: css Copy code
-  /* Top Organization Bar */ .org-bar {
+/* thenaddthese new styles for the org bar and titles: css Copy code */
+/* Top Organization Bar */
+/* Organization Header Bar */
+.org-bar {
   width: 100%;
   text-align: center;
-  padding: 20px 0;
+  padding: 10px 0 12px 0; /* reduced height */
   background: linear-gradient(90deg, #ffd700, #ff6b00, #dd2476);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Organization Name */
+.org-name {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  letter-spacing: 0.8px;
+  margin: 0;
+  line-height: 1.3;
+}
+
+/* Subtitle */
+.org-subtitle {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #fff8dc, #ffe4b5, #ffb347);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* =============================== */
+/* 🌟 Top Organization Bar Styles */
+/* =============================== */
+
+.org-bar {
+  width: 100%;
+  text-align: center;
+  padding: 25px 0;
+  background: linear-gradient(90deg, #ffd700, #ff6b00, #dd2476);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
 .org-name {
   font-family: "Playfair Display", serif;
-  font-size: 26px;
+  font-size: 30px;
+  font-weight: 700;
   color: #fff;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
-  letter-spacing: 1px;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+  letter-spacing: 1.5px;
 }
 
 .org-subtitle {
@@ -236,5 +272,29 @@ thenaddthese new styles for the org bar and titles: css Copy code
   -webkit-text-fill-color: transparent;
   margin-top: 6px;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.8px;
+}
+
+.stats-background {
+  background: #fdfaf3;
+  border-radius: 20px;
+  padding: 30px 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.sai-image-container {
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 4 / 3;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
