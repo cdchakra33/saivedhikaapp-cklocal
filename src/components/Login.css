@@ -1,3 +1,11 @@
+/* -------------------------------------------------
+   SAI VEDHIKA LOGIN PAGE - FINAL REFINED VERSION
+   (Compact header, responsive, safe interactivity)
+--------------------------------------------------*/
+
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Poppins:wght@400;500;600&display=swap");
+
 /* Global Reset */
 * {
   margin: 0;
@@ -5,103 +13,192 @@
   box-sizing: border-box;
 }
 
+html,
 body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
   font-family: "Poppins", sans-serif;
-  background: linear-gradient(to right, #f0f4ff, #fafbff);
+  background: linear-gradient(to bottom right, #85e3f3, #b0fdf9);
+  color: #90f8e7;
+  caret-color: transparent; /* hide caret globally */
 }
 
-/* Page Layout */
+/* Page Wrapper */
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+/* ----------------------------------------
+   ORGANIZATION HEADER (True Left Alignment)
+-----------------------------------------*/
+.org-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  background: #69034b;
+  border-bottom: 2px solid #c55592;
+  box-shadow: 0 2px 6px rgba(70, 11, 11, 0.05);
+  /* padding: 5px 2px; */
+  position: relative;
+}
+
+.org-name {
+  font-family: "Poppins", sans-serif;
+  font-size: 22px;
+  color: #e9e9f0;
+  font-weight: 600;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+
+.org-subtitle {
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  color: #555;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  line-height: 1.2;
+}
+
+.org-bar-content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+/* .org-logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  background: white;
+  border: 2px solid #f4b400;
+} */
+
+.org-logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 60%;
+  object-fit: cover;
+  background: none;
+  /* border: 1px solid #50183d; */
+  /* box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1); */
+  box-shadow: none;
+  border: none;
+}
+
+.org-text {
+  text-align: left;
+}
+
+.org-subtitle {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  color: #555;
+  font-weight: 500;
+}
+
+/* ----------------------------------------
+   PAGE BODY LAYOUT
+-----------------------------------------*/
 .login-page {
   display: flex;
-  flex-direction: row;
   justify-content: center;
   align-items: center;
-  min-height: 100vh;
-  padding: 40px;
-  caret-color: transparent;
+  flex-wrap: wrap;
+  padding: 30px 10px;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1100px;
 }
 
 /* LEFT SECTION */
 .login-left {
-  flex: 1;
+  flex: 1 1 350px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  margin-right: 40px;
-  pointer-events: none;
+  margin: 20px;
+}
+
+.stats-background {
+  background: linear-gradient(145deg, #fffaf5, #fff1e5);
+  border: 2px solid #ffe0b2;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  text-align: center;
 }
 
 .sai-image {
-  width: 100%;
-  height: 75%;
-  object-fit: cover; /* makes it fill nicely */
+  width: 220px;
   border-radius: 15px;
-  pointer-events: none;
-  user-select: none;
-  cursor: default;
-  outline: none;
-  display: block;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 14px rgba(255, 107, 0, 0.2);
 }
 
-/* RIGHT SECTION */
+/* RIGHT SECTION - LOGIN CARD */
 .login-card {
-  flex: 1;
-  background: #fff;
-  padding: 30px 40px;
-  border-radius: 12px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
-  max-width: 420px;
-  width: 100%;
+  flex: 1 1 350px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 5px 5px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(255, 107, 0, 0.15);
+  max-width: 320px;
   text-align: center;
-  caret-color: transparent;
-  user-select: none;
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s ease;
 }
 
-/* ORGANIZATION HEADER */
-.org-header {
-  margin-bottom: 20px;
+.login-card:hover {
+  transform: translateY(-4px);
 }
 
-.org-title {
-  font-size: 20px;
-  font-weight: 700;
-  color: #1e3c72;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-}
-
-.org-subtitle {
-  font-size: 16px;
-  font-weight: 600;
-  background: linear-gradient(90deg, #ff512f, #dd2476);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  margin-top: 5px;
-}
-
-/* LOGO */
+/* Logo */
 .logo-section {
   display: flex;
   justify-content: center;
-  margin: 10px 0 15px 0;
+  margin-bottom: 15px;
 }
 
 .logo {
-  width: 100px;
-  height: 100px;
-  object-fit: cover;
+  width: 90px;
+  height: 90px;
   border-radius: 50%;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  object-fit: cover;
 }
 
-/* FORM TITLE */
+/* Title */
 .login-title {
-  font-size: 22px;
-  font-weight: 600;
-  color: #333;
-  margin-bottom: 20px;
-  user-select: none;
+  font-family: "Cinzel Decorative", serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #69034b;
+  /* background: linear-gradient(60deg, #591669, #dbd4d8); */
+  /* -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; */
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+  text-shadow: 0 0 10px rgba(255, 107, 0, 0.25);
+}
+
+.login-subtitle {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  color: #2a2a72;
+  font-weight: 500;
+  margin: 0;
+  letter-spacing: 0.4px;
 }
 
 /* INPUTS */
@@ -109,79 +206,93 @@ input {
   width: 100%;
   padding: 12px;
   margin: 8px 0;
-  font-size: 16px;
-  border: 1px solid #ccc;
+  font-size: 15px;
+  border: 1.5px solid #ccc;
   border-radius: 6px;
   outline: none;
-  caret-color: auto;
+  transition: 0.3s;
+  background-color: #fff;
+  pointer-events: auto;
+  user-select: text;
   cursor: text;
+  caret-color: auto;
 }
 
 input:focus {
-  border-color: #3b5998;
-  box-shadow: 0 0 5px rgba(59, 89, 152, 0.4);
+  border-color: #ff6b00;
+  box-shadow: 0 0 6px rgba(255, 107, 0, 0.4);
 }
 
 /* BUTTON */
 button {
   width: 100%;
   padding: 12px;
-  background: linear-gradient(90deg, #3b5998, #2b387a);
+  margin-top: 14px;
+  background: linear-gradient(90deg, #ff6b00, #dd2476);
   color: white;
-  border: none;
   font-size: 16px;
-  font-weight: 500;
+  border: none;
   border-radius: 6px;
-  margin-top: 12px;
+  font-weight: 500;
   cursor: pointer;
-  transition: background 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 107, 0, 0.3);
+  transition: all 0.3s;
+  pointer-events: auto;
 }
 
 button:hover {
-  background: linear-gradient(90deg, #2b387a, #3b5998);
-}
-
-button:disabled {
-  background: #888;
-  cursor: not-allowed;
+  transform: scale(1.02);
+  background: linear-gradient(90deg, #dd2476, #ff6b00);
 }
 
 /* LINKS */
 .options {
-  margin-top: 15px;
+  margin-top: 18px;
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 6px;
 }
 
 .options a {
-  color: #007bff;
+  color: #ff6b00;
   text-decoration: none;
   font-size: 14px;
+  font-weight: 500;
+  transition: color 0.3s;
+  pointer-events: auto;
+  cursor: pointer;
 }
 
 .options a:hover {
+  color: #dd2476;
   text-decoration: underline;
 }
 
-/* RESPONSIVE */
-@media (max-width: 768px) {
+/* ----------------------------------------
+   RESPONSIVE DESIGN
+-----------------------------------------*/
+@media (max-width: 900px) {
   .login-page {
     flex-direction: column;
+    align-items: center;
     padding: 20px;
   }
 
   .login-left {
-    margin-right: 0;
-    margin-bottom: 30px;
+    margin: 0 0 30px 0;
   }
 
   .sai-image {
     width: 180px;
   }
 
-  .org-title {
-    font-size: 18px;
+  .login-card {
+    width: 100%;
+    max-width: 380px;
+  }
+
+  .org-name {
+    font-size: 22px;
   }
 
   .org-subtitle {
@@ -189,112 +300,71 @@ button:disabled {
   }
 }
 
-/* Disable unwanted caret outside input */
-.login-page *:focus {
-  outline: none !important;
+/* ----------------------------------------
+   INTERACTIVITY CONTROL
+   (Only inputs, buttons, and links are active)
+-----------------------------------------*/
+body * {
+  pointer-events: none;
+  user-select: none;
+  cursor: default;
+  outline: none;
 }
 
-/* Google Font Imports */
-@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap");
-
-/* Wrapper */
-.login-wrapper {
-  background: linear-gradient(to bottom right, #fffaf3, #fff8f0);
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-items: center;
-}
-/* thenaddthese new styles for the org bar and titles: css Copy code */
-/* Top Organization Bar */
-/* Organization Header Bar */
-.org-bar {
-  width: 100%;
-  text-align: center;
-  padding: 10px 0 12px 0; /* reduced height */
-  background: linear-gradient(90deg, #ffd700, #ff6b00, #dd2476);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+/* Re-enable interactivity for form elements */
+input,
+button,
+a,
+select,
+textarea {
+  pointer-events: auto;
+  user-select: text;
+  cursor: text;
+  outline: none;
+  display: inline-block;
 }
 
-/* Organization Name */
-.org-name {
-  font-family: "Playfair Display", serif;
-  font-size: 22px;
-  font-weight: 700;
-  color: #fff;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
-  letter-spacing: 0.8px;
-  margin: 0;
-  line-height: 1.3;
+/* -------------------------------------------------
+   INTERACTIVITY & CARET CONTROL
+   (Only inputs, buttons, and links are clickable;
+    caret shows only inside input fields)
+--------------------------------------------------*/
+
+/* Disable pointer and caret globally */
+body * {
+  pointer-events: none;
+  user-select: none;
+  cursor: default;
+  caret-color: transparent; /* hides text cursor */
+  outline: none;
 }
 
-/* Subtitle */
-.org-subtitle {
-  font-family: "Poppins", sans-serif;
-  font-size: 14px;
-  font-weight: 600;
-  background: linear-gradient(90deg, #fff8dc, #ffe4b5, #ffb347);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  margin-top: 4px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+/* Re-enable interactivity and caret for active elements */
+input,
+textarea,
+button,
+a,
+select {
+  pointer-events: auto;
+  user-select: text;
+  outline: none;
 }
 
-/* =============================== */
-/* 🌟 Top Organization Bar Styles */
-/* =============================== */
-
-.org-bar {
-  width: 100%;
-  text-align: center;
-  padding: 25px 0;
-  background: linear-gradient(90deg, #ffd700, #ff6b00, #dd2476);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+/* Caret visible only in input or textarea */
+input,
+textarea {
+  caret-color: auto; /* enables blinking caret only here */
+  cursor: text; /* normal text cursor */
 }
 
-.org-name {
-  font-family: "Playfair Display", serif;
-  font-size: 30px;
-  font-weight: 700;
-  color: #fff;
-  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
-  letter-spacing: 1.5px;
+/* Button and links retain clickable pointer */
+button,
+a {
+  cursor: pointer;
 }
 
-.org-subtitle {
-  font-family: "Poppins", sans-serif;
-  font-size: 18px;
-  font-weight: 600;
-  background: linear-gradient(90deg, #fff8dc, #ffe4b5, #ffb347);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  margin-top: 6px;
-  text-transform: uppercase;
-  letter-spacing: 0.8px;
-}
-
-.stats-background {
-  background: #fdfaf3;
-  border-radius: 20px;
-  padding: 30px 25px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-.sai-image-container {
-  width: 100%;
-  max-width: 480px;
-  aspect-ratio: 4 / 3;
-  border-radius: 15px;
-  overflow: hidden;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
-  margin-bottom: 20px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+input:focus {
+  border-color: #ff6b00;
+  box-shadow: 0 0 6px rgba(255, 107, 0, 0.4);
+  transition: box-shadow 0.2s ease-in-out;
 }

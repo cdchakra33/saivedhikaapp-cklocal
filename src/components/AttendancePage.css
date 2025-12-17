@@ -1,0 +1,243 @@
+/* ------------------------------
+   Container & Header
+--------------------------------*/
+.attendance-container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  margin: 30px auto;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.attendance-container h2 {
+  text-align: center;
+  color: #b30059;
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ------------------------------
+   Filter Section
+--------------------------------*/
+.filter-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-end;
+  margin-bottom: 25px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.filter-group label {
+  font-weight: 500;
+  color: #333;
+  font-size: 13px;
+}
+
+.filter-group input {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* ------------------------------
+   Search Box
+--------------------------------*/
+.search-box {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  width: 100%;
+  max-width: 300px;
+}
+
+.search-input {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.search-input input {
+  flex: 1;
+  padding: 8px 40px 8px 10px; /* <-- add right padding for icon space */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  height: 36px;
+}
+
+/* Search Icon Button (perfectly aligned on right edge) */
+.icon-btn {
+  position: absolute;
+  right: 5px; /* small gap from right edge */
+  top: 50%;
+  transform: translateY(-50%);
+  background: linear-gradient(90deg, #ff4da6, #d63384);
+  border: none;
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.icon-btn:hover {
+  background: #b12b70;
+}
+
+/* ------------------------------
+   Attendance Table
+--------------------------------*/
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.attendance-table th,
+.attendance-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.attendance-table th {
+  background-color: #fce4ec;
+  color: #333;
+  font-weight: 600;
+}
+
+.attendance-table tr:hover {
+  background: #f8f9fa;
+}
+
+/* ------------------------------
+   Remarks Section
+--------------------------------*/
+.remarks-section {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.remarks-section label {
+  font-size: 13px;
+  color: #333;
+  font-weight: 500;
+}
+
+.remarks-section input {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* ------------------------------
+   Submit Button
+--------------------------------*/
+.submit-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.submit-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #218838;
+}
+
+.search-box {
+  flex: 1.5;
+  min-width: 260px;
+}
+
+.search-button {
+  background-color: #d63384;
+  border: none;
+  color: white;
+  width: 45px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.search-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  overflow: hidden;
+  height: 40px;
+  background-color: white;
+}
+
+/* ✅ Clean Registration Code Search Bar */
+.registration-search {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.registration-search input {
+  width: 100%;
+  height: 36px;
+  padding: 8px 38px 8px 10px; /* padding-right for icon space */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.registration-search button {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: #ff4da6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.registration-search button:hover {
+  color: #d63384;
+}

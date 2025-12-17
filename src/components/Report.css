@@ -1,0 +1,113 @@
+.report-container {
+  width: 94%;
+  margin: 25px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+  font-family: "Poppins", sans-serif;
+}
+
+.report-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #1d3c6a;
+}
+
+/* ------------------- FILTERS ------------------- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+  justify-content: center;
+}
+
+.filters input,
+.filters select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #bfbfbf;
+  font-size: 14px;
+  min-width: 150px;
+}
+
+/* Smaller widths for specific input boxes */
+.small-input {
+  width: 120px !important;
+}
+
+.medium-input {
+  width: 180px !important;
+}
+
+/* ------------------- TABLES ------------------- */
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.report-table th {
+  background: #1976d2;
+  color: white;
+  padding: 10px;
+  font-size: 15px;
+  text-align: center;
+}
+
+.report-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ececec;
+  font-size: 14px;
+  text-align: center;
+}
+
+.report-table tr:hover {
+  background: #f2f7ff;
+}
+
+/* ------------------- SUMMARY ------------------- */
+.summary-title {
+  color: #1d3c6a;
+  font-weight: 600;
+  margin: 25px 0 10px 0;
+  font-size: 18px;
+}
+
+.summary-table th {
+  background: #5a98f2;
+}
+
+/* Highlight the "Amrutha Kalasam Distribution" row */
+.report-table tr td:first-child {
+  font-weight: 500;
+}
+
+.report-table tr.amrutha-row {
+  background: #fff8e1 !important; /* light gold highlight */
+  font-weight: 600;
+}
+
+/* ------------------- RESPONSIVE ------------------- */
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filters input,
+  .filters select {
+    width: 100% !important;
+  }
+
+  .report-table th,
+  .report-table td {
+    font-size: 13px;
+    padding: 8px;
+  }
+}
